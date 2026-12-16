@@ -1,0 +1,1404 @@
+
+/* =====================================
+   VYRA BY LENA FIT
+   FULLA D'ESTILS
+===================================== */
+
+
+/* CONFIGURACIO GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-image: url("../imatges/portada.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #49382F;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* MENU SUPERIOR */
+
+header {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F7F4EF;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+    color: #49382F;
+}
+
+.logo span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 8px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #49382F;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #A17D68;
+}
+
+
+/* PORTADA PRINCIPAL */
+
+.portada {
+    min-height: 750px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(235, 218, 198, 0.88) 0%,
+            rgba(235, 218, 198, 0.40) 50%,
+            rgba(235, 218, 198, 0.05) 100%
+        ),
+        url("../imatges/imatgeportada.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.portada-text {
+    width: 45%;
+    max-width: 500px;
+    padding: 35px;
+    position: relative;
+    z-index: 1;
+    background: rgba(247, 244, 239, 0.96);
+    border: 1px solid rgba(128, 102, 83, 0.35);
+}
+
+.portada-text h1 {
+    font-size: 58px;
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.portada-text > p:not(.etiqueta) {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+
+.portada h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    line-height: 1.1;
+    margin-bottom: 22px;
+    color: #49382F;
+}
+
+.portada-text > p:not(.etiqueta) {
+    font-size: 15px;
+    line-height: 1.85;
+    margin-bottom: 28px;
+}
+
+.boto {
+    display: inline-block;
+    border: 1px solid #806653;
+    padding: 12px 22px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.boto:hover {
+    background-color: #49382F;
+    color: #F7F4EF;
+}
+
+
+/* PRESENTACIO DE LENA */
+
+.presentacio {
+    padding: 65px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 65px;
+    background-color: #FBFAF8;
+}
+
+.presentacio-foto {
+    width: 42%;
+    height: 290px;
+    background-color: #EAE1D5;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.presentacio-foto img {
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: bottom;
+}
+
+.presentacio-text {
+    width: 52%;
+}
+
+.presentacio h2 {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.presentacio-text p:not(.etiqueta) {
+    font-size: 11px;
+    line-height: 1.9;
+    margin-bottom: 13px;
+}
+
+.enllac {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #A17D68;
+    padding-bottom: 5px;
+}
+
+
+/* COL·LECCIO DE PRODUCTES */
+
+.productes {
+    background-color: #F0ECE6;
+    padding: 65px 8%;
+}
+
+.productes-cap {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 35px;
+    gap: 30px;
+}
+
+.productes h2 {
+    font-size: 38px;
+    line-height: 1.1;
+}
+
+.productes-cap > p {
+    width: 45%;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.foto-ampolles {
+    width: 100%;
+    margin-bottom: 25px;
+    background-color: #FFFFFF;
+}
+
+.foto-ampolles img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.noms-productes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.targeta {
+    background-color: #FBFAF8;
+    padding: 18px 14px;
+    min-height: 105px;
+}
+
+.targeta span {
+    font-size: 9px;
+    color: #A17D68;
+}
+
+.targeta h3 {
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.targeta p {
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+.productes .enllac {
+    margin-top: 25px;
+}
+
+
+/* FILOSOFIA DE LA MARCA */
+
+.filosofia {
+    padding: 65px 10%;
+    background-color: #FBFAF8;
+}
+
+.filosofia h2 {
+    font-size: 37px;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.text-filosofia {
+    max-width: 570px;
+    font-size: 11px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.columnes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.columnes article {
+    border-top: 1px solid #D6C9BC;
+    padding-top: 15px;
+}
+
+.columnes h3 {
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.columnes p {
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+
+/* VALORS DE VYRA */
+
+.valors {
+    background-color: #49382F;
+    color: #F7F4EF;
+    padding: 60px 10%;
+}
+
+.valors .etiqueta {
+    color: #D1BDA9;
+}
+
+.valors h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.graella-valors {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px 25px;
+}
+
+.graella-valors h3 {
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.graella-valors p {
+    font-size: 10px;
+    line-height: 1.8;
+    color: #E0D4C9;
+}
+
+
+/* PEU DE PAGINA */
+
+footer {
+    background-color: #EAE1D5;
+    padding: 35px 10%;
+    text-align: center;
+    color: #49382F;
+}
+
+footer h2 {
+    font-size: 26px;
+    letter-spacing: 3px;
+}
+
+footer p {
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-top: 8px;
+}
+
+footer a {
+    display: inline-block;
+    font-size: 10px;
+    margin-top: 12px;
+}
+
+
+/* ADAPTACIO A MOBILS */
+
+@media (max-width: 700px) {
+
+    header {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .portada {
+        flex-direction: column;
+        padding: 40px 8% 0;
+        text-align: center;
+    }
+
+    .portada-text,
+    .portada-imatge {
+        width: 100%;
+    }
+
+    .portada h1 {
+        font-size: 43px;
+    }
+
+    .portada-imatge {
+        height: 320px;
+    }
+
+    .presentacio {
+        flex-direction: column;
+        padding: 40px 8%;
+        gap: 30px;
+    }
+
+    .presentacio-foto,
+    .presentacio-text {
+        width: 100%;
+    }
+
+    .productes-cap {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .productes-cap > p {
+        width: 100%;
+    }
+
+    .noms-productes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .columnes {
+        grid-template-columns: 1fr;
+    }
+
+    .graella-valors {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================
+   PAGINA QUI SOM - VYRA
+===================================== */
+
+.pagina-qui-som {
+    background-color: #F7F4EF;
+    color: #49382F;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.pagina-qui-som h1,
+.pagina-qui-som h2,
+.pagina-qui-som h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+}
+
+.pagina-qui-som a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* MENU */
+
+.pagina-qui-som header {
+    min-height: 75px;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F7F4EF;
+}
+
+.pagina-qui-som .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+.pagina-qui-som .logo span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 8px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.pagina-qui-som nav {
+    display: flex;
+    gap: 25px;
+}
+
+.pagina-qui-som nav a {
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.pagina-qui-som nav a:hover,
+.pagina-qui-som nav .actiu {
+    color: #A17D68;
+}
+
+/* PORTADA */
+
+
+.pagina-qui-som .portada {
+    background-color: #EAE1D5;
+    background-image: none;
+    padding: 75px 10%;
+    text-align: center;
+    display: block;
+}
+
+
+.pagina-qui-som .etiqueta {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #927764;
+    margin-bottom: 20px;
+}
+
+.pagina-qui-som .portada h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.pagina-qui-som .portada p:not(.etiqueta) {
+    max-width: 600px;
+    margin: auto;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* HISTORIA DE LENA */
+
+.pagina-qui-som .historia {
+    background-color: #FBFAF8;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.pagina-qui-som .foto-lena {
+    width: 43%;
+    height: 430px;
+    background-color: #EAE1D5;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+
+.pagina-qui-som .foto-lena img {
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: bottom;
+}
+
+.pagina-qui-som .text-historia {
+    width: 57%;
+}
+
+.pagina-qui-som .text-historia h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.pagina-qui-som .text-historia p:not(.etiqueta) {
+    font-size: 11px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+/* NAIXEMENT DE VYRA */
+
+.pagina-qui-som .naixement {
+    background-color: #F0ECE6;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.pagina-qui-som .naixement h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.pagina-qui-som .naixement > p:not(.etiqueta) {
+    max-width: 700px;
+    margin: auto;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.pagina-qui-som .tres-valors {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+    text-align: left;
+}
+
+.pagina-qui-som .tres-valors article {
+    background-color: #FBFAF8;
+    padding: 25px;
+    border-top: 2px solid #B69B83;
+}
+
+.pagina-qui-som .tres-valors h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.pagina-qui-som .tres-valors p {
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+/* COMUNITAT */
+
+.pagina-qui-som .comunitat {
+    background-color: #FBFAF8;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.pagina-qui-som .comunitat h2 {
+    font-size: 37px;
+    margin-bottom: 18px;
+}
+
+.pagina-qui-som .comunitat p:not(.etiqueta) {
+    max-width: 650px;
+    margin: auto;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.pagina-qui-som .boto {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    border: 1px solid #806653;
+    font-size: 9px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.pagina-qui-som .boto:hover {
+    background-color: #49382F;
+    color: #F7F4EF;
+}
+
+/* PEU DE PAGINA */
+
+.pagina-qui-som footer {
+    background-color: #EAE1D5;
+    padding: 35px 10%;
+    text-align: center;
+}
+
+.pagina-qui-som footer h2 {
+    font-size: 26px;
+    letter-spacing: 3px;
+}
+
+.pagina-qui-som footer p {
+    font-size: 9px;
+    margin-top: 8px;
+    letter-spacing: 1px;
+}
+
+.pagina-qui-som footer a {
+    display: inline-block;
+    font-size: 10px;
+    margin-top: 12px;
+}
+
+/* MOBILS */
+
+@media (max-width: 700px) {
+
+    .pagina-qui-som header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .pagina-qui-som nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .pagina-qui-som .portada h1 {
+        font-size: 40px;
+    }
+
+    .pagina-qui-som .historia {
+        flex-direction: column;
+        padding: 40px 8%;
+        gap: 30px;
+    }
+
+    .pagina-qui-som .foto-lena,
+    .pagina-qui-som .text-historia {
+        width: 100%;
+    }
+
+    .pagina-qui-som .foto-lena {
+        height: 350px;
+    }
+
+    .pagina-qui-som .tres-valors {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* AJUSTOS FINALS - PORTADA QUI SOM */
+
+.pagina-qui-som .portada {
+    background-color: #EAE1D5;
+    background-image: none;
+    min-height: 0;
+    height: auto;
+    padding: 75px 10%;
+    display: block;
+    text-align: center;
+}
+
+.pagina-qui-som .portada h1 {
+    font-size: 46px;
+    margin-bottom: 20px;
+}
+
+.pagina-qui-som .portada p:not(.etiqueta) {
+    max-width: 550px;
+    margin: auto;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* =====================================
+   PAGINA PRODUCTES - VYRA
+===================================== */
+
+/* FONS GENERAL */
+
+body.pagina-productes {
+    background-image: none;
+    background-color: #F7F4EF;
+    color: #49382F;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* MENU */
+
+.pagina-productes header {
+    min-height: 75px;
+    height: auto;
+    padding: 15px 8%;
+    background-color: #F7F4EF;
+}
+
+.pagina-productes .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+.pagina-productes .logo span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 8px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.pagina-productes nav {
+    display: flex;
+    gap: 25px;
+}
+
+.pagina-productes nav a {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #49382F;
+}
+
+.pagina-productes nav a:hover,
+.pagina-productes nav .actiu {
+    color: #A17D68;
+}
+
+/* PORTADA */
+
+.pagina-productes .portada {
+    background-image: none;
+    background-color: #EAE1D5;
+    min-height: 0;
+    height: auto;
+    padding: 85px 10%;
+    display: block;
+    text-align: center;
+}
+
+.pagina-productes .etiqueta {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #927764;
+    margin-bottom: 20px;
+}
+
+.pagina-productes .portada h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.pagina-productes .portada p:not(.etiqueta) {
+    max-width: 650px;
+    margin: auto;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* COL·LECCIO */
+
+.pagina-productes .colleccio {
+    background-color: #FBFAF8;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.pagina-productes .colleccio h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.pagina-productes .introduccio {
+    max-width: 650px;
+    margin: auto;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* AMPOLLES */
+
+.pagina-productes .foto-ampolles {
+    display: none;
+}
+
+/* TARGETES DELS PRODUCTES */
+
+.pagina-productes .productes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 45px;
+    padding: 0;
+    background: transparent;
+    text-align: left;
+}
+
+.pagina-productes .producte {
+    background-color: #F0ECE6;
+    padding: 25px 20px;
+    border-top: 2px solid #B69B83;
+    min-width: 0;
+}
+
+.pagina-productes .producte .numero {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #927764;
+    margin-bottom: 15px;
+}
+
+.pagina-productes .producte h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.pagina-productes .producte img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    margin: 15px auto 20px;
+}
+
+.pagina-productes .producte p {
+    font-size: 11px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.pagina-productes .producte .sabor {
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #927764;
+}
+
+.pagina-productes .producte strong {
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* FILOSOFIA */
+
+.pagina-productes .filosofia {
+    background-color: #EAE1D5;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.pagina-productes .filosofia h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.pagina-productes .filosofia p:not(.etiqueta) {
+    max-width: 700px;
+    margin: auto;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.pagina-productes .boto {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    border: 1px solid #806653;
+    font-size: 9px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.pagina-productes .boto:hover {
+    background-color: #49382F;
+    color: #F7F4EF;
+}
+
+/* PEU DE PAGINA */
+
+.pagina-productes footer {
+    background-color: #49382F;
+    color: #F7F4EF;
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.pagina-productes footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    letter-spacing: 3px;
+}
+
+.pagina-productes footer p {
+    font-size: 9px;
+    margin-top: 9px;
+    letter-spacing: 1px;
+}
+
+.pagina-productes footer a {
+    display: inline-block;
+    font-size: 10px;
+    margin-top: 12px;
+}
+
+/* ADAPTACIO A MOBILS */
+
+@media (max-width: 850px) {
+    .pagina-productes .productes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .pagina-productes header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .pagina-productes nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .pagina-productes .portada h1 {
+        font-size: 40px;
+    }
+
+    .pagina-productes .productes {
+        grid-template-columns: 1fr;
+    }
+
+    .pagina-productes .colleccio,
+    .pagina-productes .filosofia {
+        padding: 45px 8%;
+    }
+}
+
+/* =====================================
+   PAGINA LA MARCA - VYRA
+===================================== */
+
+.pagina-marca {
+    background-color: #F7F4EF;
+    color: #49382F;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.pagina-marca h1,
+.pagina-marca h2,
+.pagina-marca h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+}
+
+.pagina-marca a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* MENU */
+
+.pagina-marca header {
+    min-height: 75px;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F7F4EF;
+}
+
+.pagina-marca .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+.pagina-marca .logo span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 8px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.pagina-marca nav {
+    display: flex;
+    gap: 25px;
+}
+
+.pagina-marca nav a {
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.pagina-marca nav a:hover,
+.pagina-marca nav .actiu {
+    color: #A17D68;
+}
+
+/* PORTADA */
+
+.pagina-marca .portada {
+    background-color: #EAE1D5;
+    padding: 75px 10%;
+    text-align: center;
+}
+
+.pagina-marca .etiqueta {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #927764;
+    margin-bottom: 20px;
+}
+
+.pagina-marca .portada h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+
+.pagina-marca .portada p:not(.etiqueta) {
+    max-width: 650px;
+    margin: auto;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* IDENTITAT */
+
+.pagina-marca .identitat {
+    background-color: #FBFAF8;
+    padding: 75px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.pagina-marca .identitat h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.pagina-marca .identitat p:not(.etiqueta) {
+    font-size: 12px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.pagina-marca .logo-gran {
+    background-color: #EAE1D5;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.pagina-marca .logo-gran h2 {
+    font-size: 65px;
+    letter-spacing: 8px;
+    margin: 0;
+}
+
+.pagina-marca .logo-gran p {
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+.pagina-marca .logo-gran .estrella {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+/* COLORS */
+
+.pagina-marca .colors {
+    background-color: #F0ECE6;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.pagina-marca .colors h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.pagina-marca .descripcio {
+    max-width: 650px;
+    margin: auto;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.pagina-marca .paleta {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.pagina-marca .color {
+    text-align: left;
+}
+
+.pagina-marca .mostra {
+    height: 110px;
+    margin-bottom: 12px;
+    border: 1px solid #D9D0C6;
+}
+
+.pagina-marca .color h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.pagina-marca .color p {
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* TIPOGRAFIA */
+
+.pagina-marca .tipografia {
+    background-color: #FBFAF8;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.pagina-marca .tipografia h2 {
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+
+.pagina-marca .fonts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    text-align: left;
+}
+
+.pagina-marca .font-card {
+    background-color: #F0ECE6;
+    padding: 30px;
+}
+
+.pagina-marca .font-card h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.pagina-marca .exemple-serif {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+}
+
+.pagina-marca .exemple-sans {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 25px;
+}
+
+.pagina-marca .font-card p {
+    font-size: 11px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+/* VALORS */
+
+.pagina-marca .valors {
+    background-color: #49382F;
+    color: #F7F4EF;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.pagina-marca .valors .etiqueta {
+    color: #D1B9A5;
+}
+
+.pagina-marca .valors h2 {
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+
+.pagina-marca .llista-valors {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: left;
+}
+
+.pagina-marca .valor {
+    border-top: 1px solid #B69B83;
+    padding-top: 20px;
+}
+
+.pagina-marca .valor h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.pagina-marca .valor p {
+    font-size: 11px;
+    line-height: 1.9;
+    color: #E4D9CF;
+}
+
+/* ESLOGAN */
+
+.pagina-marca .eslogan {
+    background-color: #EAE1D5;
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.pagina-marca .eslogan h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.pagina-marca .eslogan p:not(.etiqueta) {
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* FOOTER */
+
+.pagina-marca footer {
+    background-color: #49382F;
+    color: #F7F4EF;
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.pagina-marca footer h2 {
+    font-size: 27px;
+    letter-spacing: 3px;
+}
+
+.pagina-marca footer p {
+    font-size: 9px;
+    margin-top: 9px;
+    letter-spacing: 1px;
+}
+
+.pagina-marca footer a {
+    display: inline-block;
+    font-size: 10px;
+    margin-top: 12px;
+}
+
+/* MOBILS */
+
+@media (max-width: 750px) {
+
+    .pagina-marca header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .pagina-marca nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .pagina-marca .portada h1 {
+        font-size: 40px;
+    }
+
+    .pagina-marca .identitat {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .pagina-marca .paleta {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pagina-marca .fonts,
+    .pagina-marca .llista-valors {
+        grid-template-columns: 1fr;
+    }
+
+    .pagina-marca .logo-gran h2 {
+        font-size: 45px;
+    }
+
+}
+
+/* CORRECCIO FINAL PAGINA LA MARCA */
+
+body.pagina-marca {
+    background-image: none;
+    background-color: #F7F4EF;
+}
+
+/* PORTADA LA MARCA */
+
+.pagina-marca .portada {
+    background-image: none;
+    background-color: #EAE1D5;
+    min-height: 0;
+    height: auto;
+    padding: 75px 10%;
+    display: block;
+    text-align: center;
+}
+/* CORRECCIO PORTADA LA MARCA */
+
+body.pagina-marca {
+    background-image: none;
+    background-color: #F7F4EF;
+}
+
+.pagina-marca .portada {
+    background-image: none;
+    background-color: #EAE1D5;
+    min-height: 0;
+    height: auto;
+    display: block;
+    padding: 75px 10%;
+    text-align: center;
+}
+

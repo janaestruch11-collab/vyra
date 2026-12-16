@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Contacte | VYRA BY LENA FIT</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #F7F4EF;
+            color: #49382F;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* MENU */
+
+        header {
+            min-height: 75px;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #F7F4EF;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 25px;
+            letter-spacing: 3px;
+        }
+
+        .logo span {
+            display: block;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 8px;
+            letter-spacing: 3px;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            font-size: 9px;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover,
+        nav .actiu {
+            color: #A17D68;
+        }
+
+        /* PORTADA */
+
+        .portada {
+            background-color: #EAE1D5;
+            padding: 85px 10%;
+            text-align: center;
+        }
+
+        .etiqueta {
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: #927764;
+            margin-bottom: 20px;
+        }
+
+        .portada h1 {
+            font-size: 52px;
+            margin-bottom: 20px;
+        }
+
+        .portada p:not(.etiqueta) {
+            max-width: 650px;
+            margin: auto;
+            font-size: 12px;
+            line-height: 1.9;
+        }
+
+        /* CONTACTE */
+
+        .contacte {
+            background-color: #FBFAF8;
+            padding: 75px 10%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .contacte h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .contacte p:not(.etiqueta) {
+            font-size: 12px;
+            line-height: 2;
+            margin-bottom: 15px;
+        }
+
+        .xarxes {
+            background-color: #F0ECE6;
+            padding: 40px;
+        }
+
+        .xarxes h3 {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .xarxes p {
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+
+        .instagram {
+            display: inline-block;
+            border: 1px solid #806653;
+            padding: 13px 22px;
+            margin-top: 10px;
+            font-size: 10px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .instagram:hover {
+            background-color: #49382F;
+            color: #F7F4EF;
+        }
+
+        /* COMUNITAT */
+
+        .comunitat {
+            background-color: #49382F;
+            color: #F7F4EF;
+            padding: 75px 10%;
+            text-align: center;
+        }
+
+        .comunitat .etiqueta {
+            color: #D1B9A5;
+        }
+
+        .comunitat h2 {
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .comunitat p:not(.etiqueta) {
+            max-width: 650px;
+            margin: auto;
+            font-size: 12px;
+            line-height: 2;
+            color: #E4D9CF;
+        }
+
+        .comunitat .instagram {
+            border-color: #E4D9CF;
+        }
+
+        .comunitat .instagram:hover {
+            background-color: #F7F4EF;
+            color: #49382F;
+        }
+
+        /* PEU DE PAGINA */
+
+        footer {
+            background-color: #EAE1D5;
+            color: #49382F;
+            padding: 40px 10%;
+            text-align: center;
+        }
+
+        footer h2 {
+            font-size: 27px;
+            letter-spacing: 3px;
+        }
+
+        footer p {
+            font-size: 9px;
+            margin-top: 9px;
+            letter-spacing: 1px;
+        }
+
+        footer a {
+            display: inline-block;
+            font-size: 10px;
+            margin-top: 12px;
+        }
+
+        /* MOBILS */
+
+        @media (max-width: 750px) {
+
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 13px;
+            }
+
+            .portada h1 {
+                font-size: 40px;
+            }
+
+            .contacte {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <!-- CAPÇALERA I MENU -->
+
+    <header>
+
+        <a href="index.html" class="logo">
+            VYRA
+            <span>BY LENA FIT</span>
+        </a>
+
+        <nav>
+            <a href="index.html">INICI</a>
+            <a href="qui-som.html">QUI SOM</a>
+            <a href="productes.html">PRODUCTES</a>
+            <a href="marca.html">LA MARCA</a>
+            <a href="contacte.html" class="actiu">CONTACTE</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PORTADA -->
+
+        <section class="portada">
+
+            <p class="etiqueta">GET IN TOUCH</p>
+
+            <h1>Parlem?</h1>
+
+            <p>
+                Ens encanta conèixer persones que comparteixen
+                la nostra passió pel fitness, el disseny
+                i un estil de vida actiu.
+                Estem aquí per escoltar-te!
+            </p>
+
+        </section>
+
+
+        <!-- INFORMACIO DE CONTACTE -->
+
+        <section class="contacte">
+
+            <div>
+
+                <p class="etiqueta">CONTACT VYRA</p>
+
+                <h2>Estem en contacte.</h2>
+
+                <p>
+                    VYRA és una marca que vol créixer
+                    al costat de la seva comunitat.
+                    Ens interessa conèixer les vostres opinions,
+                    idees i propostes.
+                </p>
+
+                <p>
+                    Si vols saber més sobre els nostres productes
+                    o sobre la marca, pots trobar-nos a Instagram.
+                </p>
+
+            </div>
+
+
+            <div class="xarxes">
+
+                <p class="etiqueta">FOLLOW OUR JOURNEY</p>
+
+                <h3>Instagram</h3>
+
+                <p>
+                    Segueix el nostre dia a dia, descobreix
+                    les novetats de VYRA i forma part
+                    de la nostra comunitat.
+                </p>
+
+                <a class="instagram"
+                   href="https://www.instagram.com/vyra.bylenafit/"
+                   target="_blank">
+                    @VYRA.BYLENAFIT
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMUNITAT -->
+
+        <section class="comunitat">
+
+            <p class="etiqueta">VYRA GIRLS CLUB</p>
+
+            <h2>More than a brand. A community.</h2>
+
+            <p>
+                VYRA Girls Club és la comunitat de persones
+                que comparteixen interessos pel fitness,
+                el benestar, la moda i l'estil de vida.
+                Volem crear un espai on tothom pugui sentir-se
+                part d'alguna cosa.
+            </p>
+
+            <a class="instagram"
+               href="https://www.instagram.com/vyra.bylenafit/"
+               target="_blank">
+                UNEIX-TE A LA COMUNITAT
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- PEU DE PAGINA -->
+
+    <footer>
+
+        <h2>VYRA</h2>
+
+        <p>BY LENA FIT</p>
+
+        <p>YOUR WORKOUT. YOUR VYRA.</p>
+
+        <a href="https://www.instagram.com/vyra.bylenafit/"
+           target="_blank">
+            @vyra.bylenafit
+        </a>
+
+        <p>© 2026 VYRA · CONTACTE</p>
+
+    </footer>
+
+</body>
+</html>
